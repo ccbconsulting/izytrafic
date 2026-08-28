@@ -1,0 +1,7 @@
+node_modules/
+data.sqlite
+data.sqlite-journal
+*.log
+*.pid
+.env
+.DS_Store

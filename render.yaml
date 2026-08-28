@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: izytrafic
+    env: node
+    plan: starter
+    region: frankfurt
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: DB_PATH
+        value: /var/data/data.sqlite
+      - key: NODE_VERSION
+        value: 22.5.0
+    disk:
+      name: izytrafic-data
+      mountPath: /var/data
+      sizeGB: 1
